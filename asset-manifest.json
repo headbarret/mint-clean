@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/mint-clean/static/css/main.fe3c52af.css",
+    "main.js": "/mint-clean/static/js/main.3fa67038.js",
+    "index.html": "/mint-clean/index.html",
+    "main.fe3c52af.css.map": "/mint-clean/static/css/main.fe3c52af.css.map",
+    "main.3fa67038.js.map": "/mint-clean/static/js/main.3fa67038.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.fe3c52af.css",
+    "static/js/main.3fa67038.js"
+  ]
+}
